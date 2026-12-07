@@ -1,68 +1,35 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <title>Hello HTML</title>
-  </head>
-  <body>
-    <h1>Hello INFO 101</h1>
-    <div>
-      <h2>HTML gives structure to the internet</h2>
-      <p>HTML is a markup language for documents designed to be displayed in a web browser. It defines both the
-      structure and content of web pages. </p>
-      <p>It uses tags enclosed in angle brackets like &lt;p> for paragraphs or &lt;h1> for main titles.</p>
-      <p>It works with an opening tag and a closing tag (which includes a slash, like &lt;/p>) to wrap around content.
-      On the left, you can see the actual HTML code that's generating what you're seeing here. Even this text is wrapped
-      in paragraph &lt;p>&lt;/p> tags.</p>
-      <p>HTML tags support multimedia formats like audio, video, and, naturally, 
-      <a href="https://en.wikipedia.org/wiki/HTML">other pages on the internet.</a></p>
-      <p>Tags also tell a browser how to display things.</p>
-    </div>
-    <br>
-    <div>
-      <h3>Here's an unordered list &lt;ul> (and this is a level 3 header &lt;h3> describing it)</h3>
-      <ul>
-        <li>Here's a list item</li>
-        <li><strong>Here's a bold list item</strong></li>
-        <li><i>This one is italics.</i></li>
-      </ul>
-      <br>
-      <h3>Tables let us store things in rows and columns</h3>
-      <table>
-        <tr>
-          <th>Column Label</th>
-          <th>Column Label</th>
-        </tr>
-        <tr>
-          <td>Data</td>
-          <td>Data</td>
-        </tr>
-        <tr>
-          <td>More Data</td>
-          <td>😠😁😧🤬😵‍💫🥸🤣</td>
-        </tr>
-      </table>
-      <br>
-      <h3>Do you like clicking things? HTML can make that happen.</h3>
-      <fieldset>
-				<legend>Radio</legend>
-				<input type="radio" id="choice-1" name="choice" value="1">
-				<label for="choice-1">Choice 1</label><br>
-				<input type="radio" id="choice-2" name="choice" value="2">
-				<label for="choice-2">Choice 2</label><br>
-				<input type="radio" id="choice-3" name="choice" value="3">
-				<label for="choice-3">Choice 3</label>
-			</fieldset>
-      <p>In fact, HTML can even let you display content and functionality from other websites. 
-      Your instructors are using HTML tags within Canvas to display this window from Trinket, 
-      which lets you type code and run it directly from Canvas.</p>
-    </div>
-    <br>
-    <details>
-      <summary>What do you think of all this structure, Willem Dafoe?</summary>
-      <img src="GKm0imK.gif">
-      <p>You're right - let's start from the top.</p>
-    </details>
-    <br>
-    <div>
-   <a href="myWork.html">Check out my informatics work</a>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sam's INFO 101 course portfolio.">
+  <title>Sam Carle | INFO 101 Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-name" href="index.html">Sam Carle <span>INFO 101 Portfolio</span></a>
+    <nav aria-label="Main navigation">
+      <a aria-current="page" href="index.html">About Me</a>
+      <a href="work.html">My Work</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="intro-panel">
+      <p class="eyebrow">A semester of making and learning</p>
+      <h1>About Me</h1>
+      <p class="lead">Hi, I’m Sam. I’m an INFO 101 student exploring how technology can help people express ideas, make things, and understand information.</p>
+      <p>This portfolio brings together creative coding, music made with code, and data visualizations from my work in R. Each project gave me a different way to experiment with the tools and concepts we covered this semester.</p>
+      <a class="button-link" href="work.html">Explore my work <span aria-hidden="true">→</span></a>
+    </section>
+    <section class="note-panel" aria-labelledby="portfolio-note">
+      <h2 id="portfolio-note">What you’ll find here</h2>
+      <p>On the <a href="work.html">My Work page</a>, you can explore my generative art, listen to my Strudel song, and view three visualizations made in R.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">Sam Carle · INFO 101</footer>
+</body>
+</html>
